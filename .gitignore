@@ -1,0 +1,68 @@
+# Unity generated project data (root-relative)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ee]xported[Oo]bj/
+/[Aa]ssetStoreTools/
+# Generated IDE projects and caches
+.vs/
+.idea/
+.vscode/
+.gradle/
+.consulo/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.unityproj
+*.tmp
+*.bak
+*.swp
+*.DotSettings.user
+# Unity-generated debug symbols and crash reports
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+/[Cc]rashReports/
+# Build outputs and packaged exports
+*.apk
+*.aab
+*.unitypackage
+*.app/
+*.exe
+# Addressables generated output (if used)
+/[Ss]erver[Dd]ata/
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+# Keep Assets (including ordinary .meta files), Packages and ProjectSettings.
+# Do not ignore .unity, .prefab, .asset, .mat or source art globally.
